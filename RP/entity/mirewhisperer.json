@@ -1,0 +1,35 @@
+{
+	"format_version": "1.20.80",
+	"minecraft:client_entity": {
+		"description": {
+			"identifier": "ancient_thirst:mirewhisperer",
+			"materials": {
+				"default": "entity_alphatest"
+			},
+			"textures": {
+				"default": "textures/entity/mirewhisperer"
+			},
+			"geometry": {
+				"default": "geometry.mirewhisperer"
+			},
+			"render_controllers": [
+				"controller.render.mirewhisperer"
+			],
+			"spawn_egg": {
+				"texture": "ancient_thirst_mirewhisperer_spawn_egg"
+			},
+			"animations": {
+				"move": "animation.mirewhisperer.move",
+				"move_controller": "controller.animation.mirewhisperer.move"
+			},
+			"scripts": {
+				"animate": [
+					"move_controller"
+				]
+			},
+			"particle_effects": {
+				"blue_flames": "minecraft:blue_flame_particle"
+			}
+		}
+	}
+}

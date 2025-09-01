@@ -1,0 +1,39 @@
+{
+	"format_version": "1.20.80",
+	"minecraft:client_entity": {
+		"description": {
+			"identifier": "ancient_thirst:withered_snake",
+			"materials": {
+				"default": "entity_alphatest"
+			},
+			"textures": {
+				"default": "textures/entity/withered_snake"
+			},
+			"geometry": {
+				"default": "geometry.withered_snake"
+			},
+			"render_controllers": [
+				"controller.render.withered_snake"
+			],
+			"spawn_egg": {
+				"base_color": "#000000",
+				"overlay_color": "#B70000"
+			},
+			"animations": {
+				"move": "animation.withered_snake.move",
+				"attack": "animation.withered_snake.attack",
+				"move_controller": "controller.animation.withered_snake.move",
+				"attack_controller": "controller.animation.withered_snake.attack"
+			},
+			"scripts": {
+				"pre_animation": [
+					"variable.moving = query.modified_move_speed > 0.0;"
+				],
+				"animate": [
+					"move_controller",
+					"attack_controller"
+				]
+			}
+		}
+	}
+}

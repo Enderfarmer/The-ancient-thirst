@@ -1,0 +1,7 @@
+[
+    {
+        "flipbook_texture": "textures/blocks/soul_fungi",
+        "blend_frames": true,
+        "ticks_per_frame": 10
+    }
+]

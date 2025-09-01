@@ -1,0 +1,33 @@
+{
+	"format_version": "1.20.80",
+	"minecraft:block": {
+		"description": {
+			"identifier": "ancient_thirst:corrupted_soul_ground",
+			"menu_category": {
+				"category": "nature"
+			}
+		},
+		"components": {
+			"minecraft:display_name": "Ground of corrupted souls",
+			"minecraft:destructible_by_mining": true,
+			"minecraft:material_instances": {
+				"up": {
+					"texture": "ancient_thirst_corrupted_soul_ground_top"
+				},
+				"east": {
+					"texture": "ancient_thirst_corrupted_soul_ground_side"
+				},
+				"north": "east",
+				"south": "east",
+				"west": "east",
+				"down": {
+					"texture": "soul_soil"
+				},
+				"*": {
+					"render_method": "opaque"
+				}
+			},
+			"minecraft:geometry": "minecraft:geometry.full_block"
+		}
+	}
+}

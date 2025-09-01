@@ -1,0 +1,123 @@
+{
+	"format_version": "1.20.80",
+	"minecraft:entity": {
+		"description": {
+			"identifier": "ancient_thirst:mob_consumer_mite",
+			"is_spawnable": true,
+			"is_summonable": true,
+			"is_experimental": false
+		},
+		"component_groups": {},
+		"components": {
+			"minecraft:attack": {
+				"damage": 2
+			},
+			"minecraft:attack_cooldown": {
+				"attack_cooldown_time": 0.8
+			},
+			"minecraft:nameable": {
+				"allow_name_tag_renaming": true
+			},
+			"minecraft:collision_box": {
+				"height": 0.4,
+				"width": 0.5
+			},
+			"minecraft:pushable": {
+				"is_pushable": true,
+				"is_pushable_by_piston": true
+			},
+			"minecraft:follow_range": {
+				"value": 16
+			},
+			"minecraft:movement": {
+				"value": 0.1
+			},
+			"minecraft:movement.basic": {},
+			"minecraft:health": {
+				"value": 3,
+				"max": 3,
+				"min": 0
+			},
+			"minecraft:physics": {
+				"has_gravity": true,
+				"has_collision": true,
+				"push_towards_closest_space": true
+			},
+			"minecraft:behavior.nearest_attackable_target": {
+				"priority": 2,
+				"within_radius": 16,
+				"entity_types": [
+					{
+						"filters": {
+							"none_of": [
+								{
+									"test": "is_family",
+									"subject": "other",
+									"value": "withered"
+								}
+							]
+						},
+						"max_dist": 16
+					}
+				],
+				"attack_interval": 1,
+				"must_see": true
+			},
+			"minecraft:behavior.move_to_random_block": {
+				"priority": 3
+			},
+			"minecraft:behavior.random_stroll": {
+				"priority": 4,
+				"speed_multiplier": 1.0
+			},
+			"minecraft:navigation.walk": {
+				"avoid_damage_blocks": true,
+				"can_jump": true,
+				"can_float": false,
+				"can_walk": true
+			},
+			"minecraft:behavior.melee_box_attack": {
+				"track_target": true,
+				"priority": 1,
+				"require_complete_path": true,
+				"speed_multiplier": 1.5,
+				"cooldown_time": 0.5
+			},
+			"minecraft:jump.static": {},
+			// "minecraft:ambient_sound_interval": {
+			// 	"event_name": "ambient",
+			// 	"range": 5,
+			// 	"value": 10
+			// },
+			"minecraft:despawn": {
+				"despawn_from_inactivity": true,
+				"despawn_from_distance": {},
+				"min_range_inactivity_timer": 30
+			},
+			"minecraft:loot": {
+				"table": "loot_tables/entities/mob_consumer_mite.json"
+			},
+			"minecraft:experience_reward": {
+				"on_death": "query.last_hit_by_player ? math.random(3, 6): 0"
+			},
+			"minecraft:type_family": {
+				"family": [
+					"monster",
+					"hostile",
+					"withered",
+					"mob_consumer_mite",
+					"mob_unit"
+				]
+			},
+			"minecraft:damage_sensor": {
+				"triggers": [
+					{
+						"cause": "wither",
+						"deals_damage": false
+					}
+				]
+			}
+		},
+		"events": {}
+	}
+}

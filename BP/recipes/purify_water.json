@@ -1,0 +1,25 @@
+{
+	"format_version": "1.12",
+	"minecraft:recipe_shapeless": {
+		"description": {
+			"identifier": "ancient_thirst:purify_water"
+		},
+		"tags": [
+			"water_purifier"
+		],
+		"ingredients": [
+			{
+				"count": 1,
+				"data": 0,
+				"item": "minecraft:water_bucket"
+			}
+		],
+		"result": [
+			{
+				"count": 3,
+				"data": 0,
+				"item": "ancient_thirst:mineral_water_bottle"
+			}
+		]
+	}
+}

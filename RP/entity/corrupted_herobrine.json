@@ -1,0 +1,36 @@
+{
+	"format_version": "1.20.80",
+	"minecraft:client_entity": {
+		"description": {
+			"identifier": "ancient_thirst:corrupted_herobrine",
+			"materials": {
+				"default": "entity_alphatest"
+			},
+			"textures": {
+				"default": "textures/entity/hungry_herobrine"
+			},
+			"geometry": {
+				"default": "geometry.corrupted_herobrine"
+			},
+			"render_controllers": [
+				"controller.render.corrupted_herobrine"
+			],
+			"spawn_egg": {
+				"base_color": "#000000",
+				"overlay_color": "#FFFFFF"
+			},
+			"animations": {
+				"attack": "animation.corrupted_herobrine.attack",
+				"move": "animation.corrupted_herobrine.move",
+				"attack_controller": "controller.animation.corrupted_herobrine.attack",
+				"move_controller": "controller.animation.corrupted_herobrine.move"
+			},
+			"scripts": {
+				"animate": [
+					"move_controller",
+					"attack_controller"
+				]
+			}
+		}
+	}
+}

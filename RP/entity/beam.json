@@ -1,0 +1,20 @@
+{
+	"format_version": "1.20.80",
+	"minecraft:client_entity": {
+		"description": {
+			"identifier": "ancient_thirst:beam",
+			"materials": {
+				"default": "entity_alphatest"
+			},
+			"textures": {
+				"default": "textures/entity/beam"
+			},
+			"geometry": {
+				"default": "geometry.beam"
+			},
+			"render_controllers": [
+				"controller.render.beam"
+			]
+		}
+	}
+}

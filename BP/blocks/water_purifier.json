@@ -1,0 +1,32 @@
+{
+	"format_version": "1.21.60",
+	"minecraft:block": {
+		"description": {
+			"identifier": "ancient_thirst:water_purifier",
+			"menu_category": {
+				"category": "items"
+			}
+		},
+		"components": {
+			"minecraft:geometry": "geometry.water_purifier",
+			"minecraft:material_instances": {
+				"default": {
+					"texture": "ancient_thirst_water_purifier",
+					"render_method": "blend"
+				}
+			},
+			"minecraft:crafting_table": {
+				"grid_size": 3,
+				"crafting_tags": [
+					"water_purifier"
+				],
+				"table_name": "Water purifier"
+			},
+			"minecraft:collision_box": false,
+			"minecraft:display_name": "Water purifier",
+			"minecraft:destructible_by_mining": {
+				"seconds_to_destroy": 0
+			}
+		}
+	}
+}

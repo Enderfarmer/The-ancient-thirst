@@ -1,0 +1,262 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.thirstspitter",
+				"texture_width": 64,
+				"texture_height": 64,
+				"visible_bounds_width": 4,
+				"visible_bounds_height": 2,
+				"visible_bounds_offset": [
+					0,
+					1,
+					0
+				]
+			},
+			"bones": [
+				{
+					"name": "root",
+					"pivot": [
+						0,
+						0,
+						-10
+					],
+					"rotation": [
+						5,
+						0,
+						0
+					]
+				},
+				{
+					"name": "waist",
+					"parent": "root",
+					"pivot": [
+						0,
+						9.55964,
+						-0.10655
+					],
+					"rotation": [
+						-115,
+						0,
+						0
+					]
+				},
+				{
+					"name": "body",
+					"parent": "waist",
+					"pivot": [
+						-1,
+						8.55964,
+						-0.10655
+					],
+					"cubes": [
+						{
+							"origin": [
+								-4,
+								9.55964,
+								-2.10655
+							],
+							"size": [
+								8,
+								12,
+								4
+							],
+							"pivot": [
+								0,
+								-2.44036,
+								-0.10655
+							],
+							"rotation": [
+								-7.5,
+								0,
+								0
+							],
+							"uv": {
+								"north": {
+									"uv": [
+										18,
+										20
+									],
+									"uv_size": [
+										8,
+										12
+									]
+								},
+								"east": {
+									"uv": [
+										16,
+										20
+									],
+									"uv_size": [
+										4,
+										12
+									]
+								},
+								"south": {
+									"uv": [
+										22,
+										20
+									],
+									"uv_size": [
+										8,
+										12
+									]
+								},
+								"west": {
+									"uv": [
+										28,
+										20
+									],
+									"uv_size": [
+										4,
+										12
+									]
+								},
+								"up": {
+									"uv": [
+										20,
+										16
+									],
+									"uv_size": [
+										8,
+										4
+									]
+								},
+								"down": {
+									"uv": [
+										28,
+										20
+									],
+									"uv_size": [
+										8,
+										-4
+									]
+								}
+							}
+						}
+					]
+				},
+				{
+					"name": "head",
+					"parent": "body",
+					"pivot": [
+						0,
+						21.55964,
+						2.89345
+					],
+					"cubes": [
+						{
+							"origin": [
+								-4,
+								22.94489,
+								-2.76758
+							],
+							"size": [
+								8,
+								8,
+								8
+							],
+							"pivot": [
+								0,
+								26.94489,
+								1.23242
+							],
+							"rotation": [
+								20,
+								0,
+								0
+							],
+							"uv": [
+								0,
+								0
+							]
+						}
+					]
+				},
+				{
+					"name": "leftArm",
+					"parent": "body",
+					"pivot": [
+						5,
+						19.55964,
+						-0.10655
+					]
+				},
+				{
+					"name": "rightArm",
+					"parent": "body",
+					"pivot": [
+						-5,
+						19.55964,
+						-0.10655
+					]
+				},
+				{
+					"name": "leftLeg",
+					"parent": "root",
+					"pivot": [
+						1.9,
+						9.55964,
+						-0.10655
+					],
+					"rotation": [
+						-45,
+						0,
+						0
+					],
+					"cubes": [
+						{
+							"origin": [
+								-0.1,
+								-2.44036,
+								-2.10655
+							],
+							"size": [
+								4,
+								12,
+								4
+							],
+							"uv": [
+								16,
+								48
+							]
+						}
+					]
+				},
+				{
+					"name": "rightLeg",
+					"parent": "root",
+					"pivot": [
+						-1.9,
+						9.55964,
+						-0.10655
+					],
+					"rotation": [
+						-45,
+						0,
+						0
+					],
+					"cubes": [
+						{
+							"origin": [
+								-3.9,
+								-2.44036,
+								-2.10655
+							],
+							"size": [
+								4,
+								12,
+								4
+							],
+							"uv": [
+								0,
+								16
+							]
+						}
+					]
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,32 @@
+{
+	"format_version": "1.20.80",
+	"minecraft:client_entity": {
+		"description": {
+			"identifier": "ancient_thirst:thirst_eye",
+			"materials": {
+				"default": "entity_alphatest"
+			},
+			"textures": {
+				"default": "textures/entity/thirst_eye"
+			},
+			"geometry": {
+				"default": "geometry.thirst_eye"
+			},
+			"render_controllers": [
+				"controller.render.thirst_eye"
+			],
+			"spawn_egg": {
+				"base_color": "#F70E0E",
+				"overlay_color": "#16F7E4"
+			},
+			"animations": {
+				"idle": "animation.thirst_eye.idle"
+			},
+			"scripts": {
+				"animate": [
+					"idle"
+				]
+			}
+		}
+	}
+}

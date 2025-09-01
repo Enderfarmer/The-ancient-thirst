@@ -1,0 +1,27 @@
+{
+	"format_version": "1.20.80",
+	"minecraft:client_entity": {
+		"description": {
+			"identifier": "ancient_thirst:block_consumer_mite",
+			"materials": {
+				"default": "entity_alphatest"
+			},
+			"textures": {
+				"default": "textures/entity/consumer_mite (1)"
+			},
+			"geometry": {
+				"default": "geometry.block_consumer_mite"
+			},
+			"render_controllers": [
+				"controller.render.block_consumer_mite"
+			],
+			"spawn_egg": {
+				"texture": "ancient_thirst_block_cons_mite_spawn_egg"
+			},
+			"animations": {
+				"move": "animation.block_consumer_mite.walk",
+				"wither": "animation.block_consumer_mite.wither"
+			}
+		}
+	}
+}

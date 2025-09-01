@@ -1,0 +1,38 @@
+{
+	"format_version": "1.20.80",
+	"minecraft:client_entity": {
+		"description": {
+			"identifier": "ancient_thirst:water_minion",
+			"materials": {
+				"default": "entity_alphablend"
+			},
+			"textures": {
+				"default": "textures/entity/water_minion"
+			},
+			"geometry": {
+				"default": "geometry.water_minion"
+			},
+			"render_controllers": [
+				"controller.render.water_minion"
+			],
+			"animations": {
+				"ranged_attack": "animation.water_minion.ranged_attack",
+				"move": "animation.water_minion.walk",
+				"controller.animation.water_minion.move": "controller.animation.water_minion.move",
+				"controller.animation.water_minion.ranged_attack": "controller.animation.water_minion.ranged_attack"
+			},
+			"spawn_egg": {
+				"texture": "ancient_thirst_water_minion_spawn_egg"
+			},
+			"scripts": {
+				"pre_animation": [
+					"variable.moving = query.modified_move_speed > 0.0;"
+				],
+				"animate": [
+					"controller.animation.water_minion.move",
+					"controller.animation.water_minion.ranged_attack"
+				]
+			}
+		}
+	}
+}

@@ -1,0 +1,39 @@
+{
+	"format_version": "1.20.80",
+	"minecraft:client_entity": {
+		"description": {
+			"identifier": "ancient_thirst:withered_animal",
+			"materials": {
+				"default": "entity_alphatest"
+			},
+			"textures": {
+				"default": "textures/entity/withered_animal"
+			},
+			"geometry": {
+				"default": "geometry.withered_animal"
+			},
+			"render_controllers": [
+				"controller.render.withered_animal"
+			],
+			"spawn_egg": {
+				"texture": "ancient_thirst_withered_animal_spawn_egg"
+			},
+			"animations": {
+				"default": "animation.withered_animal.default",
+				"move": "animation.withered_animal.move",
+				"attack": "animation.withered_animal.attack",
+				"move_controller": "controller.animation.withered_animal.move",
+				"attack_controller": "controller.animation.withered_animal.attack"
+			},
+			"scripts": {
+				"pre_animation": [
+					"variable.moving = query.modified_move_speed > 0.0;"
+				],
+				"animate": [
+					"attack_controller",
+					"move_controller"
+				]
+			}
+		}
+	}
+}

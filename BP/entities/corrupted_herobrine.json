@@ -1,0 +1,112 @@
+{
+    "format_version": "1.20.80",
+    "minecraft:entity": {
+        "description": {
+            "identifier": "ancient_thirst:corrupted_herobrine",
+            "is_spawnable": true,
+            "is_summonable": true,
+            "is_experimental": false
+        },
+        "component_groups": {},
+        "components": {
+            "minecraft:nameable": {
+                "allow_name_tag_renaming": true
+            },
+            "minecraft:physics": {
+                "has_collision": true,
+                "has_gravity": true,
+                "push_towards_closest_space": false
+            },
+            "minecraft:collision_box": {
+                "width": 1,
+                "height": 1.5
+            },
+            "minecraft:pushable": {
+                "is_pushable": true,
+                "is_pushable_by_piston": true
+            },
+            "minecraft:movement.basic": {},
+            "minecraft:movement": {
+                "value": 0.3
+            },
+            "minecraft:navigation.walk": {
+                "avoid_damage_blocks": true,
+                "avoid_portals": false,
+                "can_walk": true,
+                "can_jump": true
+            },
+            "minecraft:jump.static": {},
+            "minecraft:health": {
+                "value": 15
+            },
+            "minecraft:behavior.random_stroll": {
+                "priority": 5,
+                "speed_multiplier": 0.8
+            },
+            "minecraft:follow_range": {
+                "value": 16
+            },
+            "minecraft:attack": {
+                "damage": 2,
+                "effect_name": "slowness",
+                "effect_duration": 4
+            },
+            "minecraft:behavior.delayed_attack": {
+                "priority": 1,
+                "track_target": true,
+                "require_complete_path": true,
+                "cooldown_time": 1,
+                "min_path_time": 0.2,
+                "speed_multiplier": 1,
+                "attack_duration": 0.5
+            },
+            "minecraft:behavior.nearest_attackable_target": {
+                "priority": 2,
+                "within_radius": 16,
+                "entity_types": [
+                    {
+                        "filters": {
+                            "none_of": [
+                                {
+                                    "test": "is_family",
+                                    "subject": "other",
+                                    "value": "withered"
+                                }
+                            ]
+                        },
+                        "max_dist": 16
+                    }
+                ],
+                "attack_interval": 1,
+                "must_see": true
+            },
+            "minecraft:behavior.look_at_target": {
+                "priority": 3
+            },
+            "minecraft:loot": {
+                "table": "loot_tables/entities/corrupted_creatures.json"
+            },
+            "minecraft:experience_reward": {
+                "on_death": "query.last_hit_by_player ? math.random(10, 30): 0"
+            },
+            "minecraft:type_family": {
+                "family": [
+                    "withered",
+                    "monster",
+                    "hostile",
+                    "corrupted_herobrine",
+                    "mob_unit"
+                ]
+            },
+            "minecraft:damage_sensor": {
+                "triggers": [
+                    {
+                        "cause": "wither",
+                        "deals_damage": false
+                    }
+                ]
+            }
+        },
+        "events": {}
+    }
+}

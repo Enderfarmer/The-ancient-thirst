@@ -1,0 +1,113 @@
+{
+	"format_version": "1.20.80",
+	"minecraft:entity": {
+		"description": {
+			"identifier": "ancient_thirst:silent_scout",
+			"is_spawnable": true,
+			"is_summonable": true,
+			"is_experimental": false
+		},
+		"component_groups": {
+			"ancient_thirst:fleeing": {
+				"minecraft:behavior.avoid_mob_type": {
+					"priority": 1,
+					"entity_types": {
+						"filters": {
+							"test": "is_family",
+							"subject": "other",
+							"value": "player"
+						}
+					},
+					"sprint_distance": 7,
+					"ignore_visibility": true,
+					"max_flee": 40,
+					"walk_speed_multiplier": 1,
+					"sprint_speed_multiplier": 1.2
+				},
+				"minecraft:behavior.run_around_like_crazy": {
+					"priority": 3
+				}
+			},
+			"ancient_thirst:scouting": {
+				"minecraft:behavior.nearest_attackable_target": {
+					"must_see": true,
+					"within_radius": 15,
+					"entity_types": {
+						"filters": {
+							"test": "is_family",
+							"subject": "other",
+							"value": "player"
+						}
+					},
+					"priority": 3
+				},
+				"minecraft:on_target_acquired": {
+					"event": "ancient_thirst:flee"
+				}
+			},
+			"ancient_thirst:despawn": {
+				"minecraft:instant_despawn": {}
+			},
+			"ancient_thirst:despawn_timer": {
+				"minecraft:timer": {
+					"time": [
+						8,
+						15
+					],
+					"time_down_event": {
+						"event": "ancient_thirst:despawn"
+					}
+				}
+			}
+		},
+		"components": {
+			"minecraft:health": {
+				"max": 4,
+				"value": 4
+			},
+			"minecraft:physics": {},
+			"minecraft:movement": {
+				"value": 0.2
+			},
+			"minecraft:navigation.climb": {
+				"avoid_sun": true
+			},
+			"minecraft:behavior.flee_sun": {
+				"priority": 11
+			},
+			"minecraft:behavior.avoid_block": {
+				"priority": 10,
+				"target_blocks": [
+					"ancient_thirst:ashen_moss",
+					"ancient_thirst:corrupted_huskwood",
+					"ancient_thirst:corrupted_soul_ground",
+					"ancient_thirst:haunted_huskwood",
+					"ancient_thirst:corrupted_huskwood",
+					"ancient_thirst:withered_soil"
+				]
+			}
+		},
+		"events": {
+			"ancient_thirst:flee": {
+				"remove": {
+					"component_groups": [
+						"ancient_thirst:scouting"
+					]
+				},
+				"add": {
+					"component_groups": [
+						"ancient_thirst:fleeing",
+						"ancient_thirst:despawn_timer"
+					]
+				}
+			},
+			"ancient_thirst:despawn": {
+				"add": {
+					"component_groups": [
+						"ancient_thirst:despawn"
+					]
+				}
+			}
+		}
+	}
+}

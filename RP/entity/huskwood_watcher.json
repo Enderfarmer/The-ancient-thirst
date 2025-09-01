@@ -1,0 +1,44 @@
+{
+	"format_version": "1.20.80",
+	"minecraft:client_entity": {
+		"description": {
+			"identifier": "ancient_thirst:huskwood_watcher",
+			"materials": {
+				"default": "entity_alphatest",
+				"emissive": "entity_emissive"
+			},
+			"textures": {
+				"default": "textures/entity/huskwood_watcher",
+				"emissive": "textures/entity/huskwood_watcher_emissive"
+			},
+			"geometry": {
+				"default": "geometry.huskwood_watcher"
+			},
+			"render_controllers": [
+				"controller.render.huskwood_watcher"
+			],
+			"spawn_egg": {
+				"base_color": "#3C4B48",
+				"overlay_color": "#07F8DC"
+			},
+			"animations": {
+				"walk": "animation.huskwood_watcher.walk",
+				"look_at_target": "animation.huskwood_watcher.look_at_target",
+				"attack": "animation.huskwood_watcher.attack",
+				"walk_controller": "controller.animation.huskwood_watcher.walk",
+				"attack_controller": "controller.animation.huskwood_watcher.attack"
+			},
+			"scripts": {
+				"pre_animation": [
+					"variable.walking = query.modified_move_speed > 0.01;",
+					"variable.attacking = variable.attack_time > 0.0;"
+				],
+				"animate": [
+					"attack_controller",
+					"look_at_target",
+					"walk_controller"
+				]
+			}
+		}
+	}
+}

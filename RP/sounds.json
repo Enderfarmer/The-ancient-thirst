@@ -1,0 +1,16 @@
+{
+    "entity_sounds": {
+        "entities": {
+            "ancient_thirst:water_bullet": {
+                "events": {
+                    "shoot": {
+                        "sound": "water_bullet.shoot"
+                    },
+                    "hit": {
+                        "sound": "water_bullet.hit"
+                    }
+                }
+            }
+        }
+    }
+}

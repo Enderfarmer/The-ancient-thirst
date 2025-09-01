@@ -1,0 +1,39 @@
+{
+	"format_version": "1.20.80",
+	"minecraft:client_entity": {
+		"description": {
+			"identifier": "ancient_thirst:mob_consumer_mite",
+			"materials": {
+				"default": "entity_alphatest"
+			},
+			"textures": {
+				"default": "textures/entity/mob_consumer_mite"
+			},
+			"geometry": {
+				"default": "geometry.mob_consumer_mite"
+			},
+			"render_controllers": [
+				"controller.render.mob_consumer_mite"
+			],
+			"spawn_egg": {
+				"texture": "ancient_thirst_mob_cons_mite_spawn_egg"
+			},
+			"animations": {
+				"default": "animation.mob_consumer_mite.default",
+				"move": "animation.mob_consumer_mite.move",
+				"attack": "animation.mob_consumer_mite.attack",
+				"move_controller": "controller.animation.mob_consumer_mite.move",
+				"attack_controller": "controller.animation.mob_consumer_mite.attack"
+			},
+			"scripts": {
+				"pre_animation": [
+					"variable.moving = query.modified_move_speed > 0.0;"
+				],
+				"animate": [
+					"attack_controller",
+					"move_controller"
+				]
+			}
+		}
+	}
+}

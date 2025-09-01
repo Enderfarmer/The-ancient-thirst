@@ -1,0 +1,31 @@
+{
+	"format_version": "1.20.80",
+	"minecraft:client_entity": {
+		"description": {
+			"identifier": "ancient_thirst:thirst_spit",
+			"materials": {
+				"default": "entity_alphatest"
+			},
+			"textures": {
+				"default": "textures/entity/thirst_spit"
+			},
+			"geometry": {
+				"default": "geometry.llamaspit"
+			},
+			"render_controllers": [
+				"controller.render.thirst_spit"
+			],
+			"particle_effects": {
+				"smoke": "minecraft:basic_smoke_particle"
+			},
+			"animations": {
+				"idle": "animation.thirstspit.idle"
+			},
+			"scripts": {
+				"animate": [
+					"idle"
+				]
+			}
+		}
+	}
+}

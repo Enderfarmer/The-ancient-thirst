@@ -1,0 +1,28 @@
+{
+	"format_version": "1.20.80",
+	"minecraft:block": {
+		"description": {
+			"identifier": "ancient_thirst:withered_soil",
+			"menu_category": {
+				"category": "nature",
+				"group": "nature"
+			}
+		},
+		"components": {
+			"minecraft:display_name": "Withered soil",
+			"minecraft:loot": "loot_tables/blocks/withered_soil.json",
+			"minecraft:friction": 0.37,
+			"minecraft:geometry": "minecraft:geometry.full_block",
+			"minecraft:material_instances": {
+				"*": {
+					"texture": "ancient_thirst_withered_soil",
+					"render_method": "alpha_test"
+				}
+			},
+			"minecraft:map_color": "#646464",
+			"minecraft:destructible_by_mining": {
+				"seconds_to_destroy": 3
+			}
+		}
+	}
+}

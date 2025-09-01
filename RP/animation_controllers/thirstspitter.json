@@ -1,0 +1,27 @@
+{
+    "format_version": "1.10.0",
+    "animation_controllers": {
+        "controller.animation.thirstspitter.ranged_attack": {
+            "initial_state": "default",
+            "states": {
+                "default": {
+                    "transitions": [
+                        {
+                            "ranged_attack": "variable.has_target || variable.attack_time > 0.0"
+                        }
+                    ]
+                },
+                "ranged_attack": {
+                    "animations": [
+                        "spit"
+                    ],
+                    "transitions": [
+                        {
+                            "default": "query.all_animations_finished"
+                        }
+                    ]
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,32 @@
+{
+	"format_version": "1.14.0",
+	"sound_definitions": {
+		"mob.withered_snake.ambient": {
+			"__use_legacy_max_distance": true,
+			"category": "hostile",
+			"max_distance": 10,
+			"min_distance": 0,
+			"sounds": [
+				"sounds/entity/ambience/withered_snake_hiss"
+			]
+		},
+		"water_bullet.hit": {
+			"__use_legacy_max_distance": true,
+			"category": "neutral",
+			"max_distance": 10,
+			"min_distance": 0,
+			"sounds": [
+				"sounds/liquid/splash"
+			]
+		},
+		"water_bullet.shoot": {
+			"__use_legacy_max_distance": true,
+			"category": "neutral",
+			"max_distance": 10,
+			"min_distance": 0,
+			"sounds": [
+				"sounds/liquid/water"
+			]
+		}
+	}
+}

@@ -1,0 +1,30 @@
+{
+	"pools": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "item",
+					"name": "ancient_thirst:withered_fang",
+					"functions": [
+						{
+							"function": "set_count",
+							"count": {
+								"min": 2,
+								"max": 4
+							}
+						}
+					]
+				}
+			]
+		},
+		{
+			"entries": [
+				{
+					"type": "loot_table",
+					"name": "entities/corrupted_creatures"
+				}
+			]
+		}
+	]
+}

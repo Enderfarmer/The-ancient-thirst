@@ -1,0 +1,66 @@
+{
+	"format_version": 2,
+	"metadata": {
+		"authors": [
+			"me"
+		],
+		"generated_with": {
+			"bridge": [
+				"2.7.50"
+			],
+			"dash": [
+				"0.11.7"
+			]
+		}
+	},
+	"header": {
+		"name": "The ancient thirst",
+		"description": "",
+		"min_engine_version": [
+			1,
+			21,
+			70
+		],
+		"uuid": "731a116e-1075-44e7-901e-4685a2b65c7d",
+		"version": [
+			1,
+			0,
+			5
+		]
+	},
+	"modules": [
+		{
+			"type": "script",
+			"uuid": "441a08b2-411a-539b-a75b-9149564177b7",
+			"version": [
+				1,
+				0,
+				0
+			],
+			"entry": "main.js"
+		},
+		{
+			"type": "data",
+			"uuid": "5edfd2eb-3a2a-495c-a908-55398f17e317",
+			"version": [
+				1,
+				0,
+				0
+			]
+		}
+	],
+	"dependencies": [
+		{
+			"uuid": "e515f906-9654-4856-b562-d84041050a0e",
+			"version": [
+				1,
+				0,
+				5
+			]
+		},
+		{
+			"module_name": "@minecraft/server",
+			"version": "1.7.0"
+		}
+	]
+}

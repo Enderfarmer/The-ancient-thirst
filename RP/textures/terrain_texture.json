@@ -1,0 +1,56 @@
+{
+	"num_mip_levels": 4,
+	"padding": 8,
+	"resource_pack_name": "The ancient thirst",
+	"texture_name": "atlas.terrain",
+	"texture_data": {
+		"ancient_thirst_withered_soil": {
+			"textures": "textures/blocks/withered_soil"
+		},
+		"ancient_thirst_lifeless_block": {
+			"textures": "textures/blocks/withered_block"
+		},
+		"ancient_thirst_corrupted_stonebrick": {
+			"textures": "textures/blocks/corrupted_stonebrick"
+		},
+		"ancient_thirst_corrupted_stonebrick_slab": {
+			"textures": "textures/blocks/corrupted_stonebrick"
+		},
+		"ancient_thirst_corrupted_soul_ground_top": {
+			"textures": {
+				"path": "textures/blocks/grass_top",
+				"overlay_color": "#00f6cf"
+			}
+		},
+		"ancient_thirst_corrupted_soul_ground_side": {
+			"textures": "textures/blocks/corrupted_soul_ground"
+		},
+		"ancient_thirst_salt_ore": {
+			"textures": "textures/blocks/salt_ore"
+		},
+		"ancient_thirst_chiseled_glass": {
+			"textures": "textures/blocks/corrupt_chiseled_glass1"
+		},
+		"ancient_thirst_corrupted_huskwood": {
+			"textures": "textures/blocks/corrupted_huskwood"
+		},
+		"ancient_thirst_haunted_huskwood": {
+			"textures": "textures/blocks/haunted_huskwood"
+		},
+		"ancient_thirst_ashen_moss": {
+			"textures": {
+				"path": "textures/blocks/pale_moss",
+				"overlay_color": "#5b5a5a"
+			}
+		},
+		"ancient_thirst_soul_fungi": {
+			"textures": "textures/blocks/soul_fungi"
+		},
+		"ancient_thirst_corruption_gem_ore": {
+			"textures": "textures/blocks/corr_gem_ore"
+		},
+		"ancient_thirst_water_purifier": {
+			"textures": "textures/blocks/water_purifier"
+		}
+	}
+}

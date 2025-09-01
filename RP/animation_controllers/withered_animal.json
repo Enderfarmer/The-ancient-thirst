@@ -1,0 +1,57 @@
+{
+    "format_version": "1.10.0",
+    "animation_controllers": {
+        "controller.animation.withered_animal.move": {
+            "initial_state": "default",
+            "states": {
+                "default": {
+                    "animations": [
+                        "default"
+                    ],
+                    "transitions": [
+                        {
+                            "moving": "query.is_moving"
+                        }
+                    ]
+                },
+                "moving": {
+                    "animations": [
+                        "move"
+                    ],
+                    "transitions": [
+                        {
+                            "default": "!variable.moving || !variable.has_target || variable.attack_time > .00"
+                        }
+                    ],
+                    "blend_transition": 0.2
+                }
+            }
+        },
+        "controller.animation.withered_animal.attack": {
+            "initial_state": "default",
+            "states": {
+                "default": {
+                    "animations": [
+                        "default"
+                    ],
+                    "transitions": [
+                        {
+                            "attack": "!variable.has_target || variable.attack_time > 0.0"
+                        }
+                    ]
+                },
+                "attack": {
+                    "animations": [
+                        "attack"
+                    ],
+                    "transitions": [
+                        {
+                            "default": "query.all_animations_finished"
+                        }
+                    ],
+                    "blend_transition": 0.2
+                }
+            }
+        }
+    }
+}

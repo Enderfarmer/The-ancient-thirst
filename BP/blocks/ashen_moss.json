@@ -1,0 +1,30 @@
+{
+    "format_version": "1.21.70",
+    "minecraft:block": {
+        "description": {
+            "identifier": "ancient_thirst:ashen_moss",
+            "menu_category": {
+                "category": "nature"
+            }
+        },
+        "components": {
+            "minecraft:destructible_by_mining": {
+                "seconds_to_destroy": 0
+            },
+            "minecraft:display_name": "Ashen moss",
+            "minecraft:material_instances": {
+                "*": {
+                    "texture": "ancient_thirst_ashen_moss"
+                }
+            },
+            "minecraft:collision_box": true,
+            "minecraft:selection_box": true,
+            "minecraft:destructible_by_explosion": {
+                "explosion_resistance": 0
+            },
+            "minecraft:flammable": true,
+            "minecraft:geometry": "minecraft:geometry.full_block",
+            "minecraft:map_color": "#665959"
+        }
+    }
+}

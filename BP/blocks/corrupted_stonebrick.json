@@ -1,0 +1,31 @@
+{
+	"format_version": "1.20.80",
+	"minecraft:block": {
+		"description": {
+			"identifier": "ancient_thirst:corrupted_stonebrick",
+			"menu_category": {
+				"category": "construction",
+				"group": "itemGroup.name.stoneBrick"
+			}
+		},
+		"components": {
+			"minecraft:geometry": "geometry.corrupted_stonebrick",
+			"minecraft:material_instances": {
+				"*": {
+					"texture": "ancient_thirst_corrupted_stonebrick",
+					"render_method": "alpha_test"
+				}
+			},
+			"minecraft:collision_box": {
+				"size": [
+					16,
+					16,
+					16
+				]
+			},
+			"minecraft:destructible_by_mining": {
+				"seconds_to_destroy": 6
+			}
+		}
+	}
+}

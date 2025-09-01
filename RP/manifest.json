@@ -1,0 +1,42 @@
+{
+	"format_version": 2,
+	"metadata": {
+		"authors": [
+			"me"
+		],
+		"generated_with": {
+			"bridge": [
+				"2.7.50"
+			],
+			"dash": [
+				"0.11.7"
+			]
+		}
+	},
+	"header": {
+		"name": "The ancient thirst",
+		"description": "",
+		"min_engine_version": [
+			1,
+			21,
+			70
+		],
+		"uuid": "e515f906-9654-4856-b562-d84041050a0e",
+		"version": [
+			1,
+			0,
+			5
+		]
+	},
+	"modules": [
+		{
+			"type": "resources",
+			"uuid": "c7293338-bfd4-4510-82cf-6eb021bdc301",
+			"version": [
+				1,
+				0,
+				0
+			]
+		}
+	]
+}

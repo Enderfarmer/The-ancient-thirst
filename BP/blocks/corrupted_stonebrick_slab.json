@@ -1,0 +1,68 @@
+{
+	"format_version": "1.20.70",
+	"minecraft:block": {
+		"description": {
+			"identifier": "ancient_thirst:corrupted_stonebrick_slab",
+			"menu_category": {
+				"category": "construction",
+				"group": "itemGroup.name.slab"
+			},
+			"traits": {
+				"minecraft:placement_position": {
+					"enabled_states": [
+						"minecraft:vertical_half"
+					]
+				}
+			}
+		},
+		"components": {
+			"minecraft:geometry": "geometry.corrupted_stonebrick_slab",
+			"minecraft:material_instances": {
+				"*": {
+					"texture": "ancient_thirst_corrupted_stonebrick_slab",
+					"render_method": "alpha_test"
+				}
+			},
+			"minecraft:collision_box": {
+				"size": [
+					16,
+					8,
+					16
+				]
+			},
+			"minecraft:selection_box": {
+				"size": [
+					16,
+					8,
+					16
+				]
+			}
+		},
+		"permutations": [
+			{
+				"components": {
+					"minecraft:transformation": {
+						"translation": [
+							0,
+							8,
+							0
+						]
+					}
+				},
+				"condition": "query.block_state('minecraft:vertical_half') == 'up'"
+			},
+			{
+				"components": {
+					"minecraft:transformation": {
+						"translation": [
+							0,
+							0,
+							0
+						]
+					}
+				},
+				"condition": "query.block_state('minecraft:vertical_half') == 'down'"
+			}
+		]
+	}
+}

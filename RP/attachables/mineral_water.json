@@ -1,0 +1,21 @@
+{
+	"format_version": "1.21.70",
+	"minecraft:attachable": {
+		"description": {
+			"identifier": "ancient_thirst:mineral_water_bottle",
+			"materials": {
+				"default": "entity_alphatest"
+			},
+			"textures": {
+				"default": "textures/items/mineral_water_model",
+				"enchanted": "textures/items/mineral_water_model"
+			},
+			"geometry": {
+				"default": "geometry.mineral_water"
+			},
+			"render_controllers": [
+				"controller.render.item_default"
+			]
+		}
+	}
+}

@@ -1,0 +1,117 @@
+{
+	"format_version": "1.20.80",
+	"minecraft:entity": {
+		"description": {
+			"identifier": "ancient_thirst:withered_snake",
+			"is_spawnable": true,
+			"is_summonable": true,
+			"is_experimental": false
+		},
+		"component_groups": {},
+		"components": {
+			"minecraft:nameable": {
+				"allow_name_tag_renaming": true
+			},
+			"minecraft:physics": {
+				"has_collision": true,
+				"has_gravity": true,
+				"push_towards_closest_space": false
+			},
+			"minecraft:collision_box": {
+				"width": 1,
+				"height": 1.5
+			},
+			"minecraft:pushable": {
+				"is_pushable": true,
+				"is_pushable_by_piston": true
+			},
+			"minecraft:movement.basic": {},
+			"minecraft:movement": {
+				"value": 0.2
+			},
+			"minecraft:navigation.walk": {
+				"avoid_damage_blocks": true,
+				"avoid_portals": false,
+				"can_walk": true,
+				"can_jump": true
+			},
+			"minecraft:jump.static": {},
+			"minecraft:health": {
+				"value": 25
+			},
+			"minecraft:behavior.random_stroll": {
+				"priority": 5,
+				"speed_multiplier": 0.8
+			},
+			"minecraft:follow_range": {
+				"value": 16
+			},
+			"minecraft:attack": {
+				"damage": 5,
+				"effect_name": "wither",
+				"effect_duration": 1
+			},
+			"minecraft:attack_cooldown": {
+				"attack_cooldown_time": 2
+			},
+			"minecraft:behavior.melee_box_attack": {
+				"priority": 1,
+				"track_target": true,
+				"cooldown_time": 2,
+				"require_complete_path": true
+			},
+			"minecraft:behavior.nearest_attackable_target": {
+				"priority": 2,
+				"within_radius": 16,
+				"entity_types": [
+					{
+						"filters": {
+							"none_of": [
+								{
+									"test": "is_family",
+									"subject": "other",
+									"value": "withered"
+								}
+							]
+						},
+						"max_dist": 16
+					}
+				],
+				"attack_interval": 1,
+				"must_see": true
+			},
+			"minecraft:behavior.look_at_target": {
+				"priority": 3
+			},
+			"minecraft:ambient_sound_interval": {
+				"event_name": "ambient",
+				"range": 10,
+				"value": 8
+			},
+			"minecraft:loot": {
+				"table": "loot_tables/entities/withered_snake.json"
+			},
+			"minecraft:experience_reward": {
+				"on_death": "query.last_hit_by_player ? math.random(5, 9): 0"
+			},
+			"minecraft:type_family": {
+				"family": [
+					"withered",
+					"monster",
+					"hostile",
+					"withered_snake",
+					"mob_unit"
+				]
+			},
+			"minecraft:damage_sensor": {
+				"triggers": [
+					{
+						"cause": "wither",
+						"deals_damage": false
+					}
+				]
+			}
+		},
+		"events": {}
+	}
+}

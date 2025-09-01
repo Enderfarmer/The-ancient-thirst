@@ -1,0 +1,33 @@
+{
+	"format_version": "1.20.80",
+	"minecraft:client_entity": {
+		"description": {
+			"identifier": "ancient_thirst:thirstspitter",
+			"materials": {
+				"default": "entity_alphatest"
+			},
+			"textures": {
+				"default": "textures/entity/thirstspitter"
+			},
+			"geometry": {
+				"default": "geometry.thirstspitter"
+			},
+			"render_controllers": [
+				"controller.render.thirstspitter"
+			],
+			"spawn_egg": {
+				"base_color": "#434F51",
+				"overlay_color": "#98FB56"
+			},
+			"animations": {
+				"spit": "animation.thirstspitter.spit",
+				"spit_controller": "controller.animation.thirstspitter.ranged_attack"
+			},
+			"scripts": {
+				"animate": [
+					"spit_controller"
+				]
+			}
+		}
+	}
+}

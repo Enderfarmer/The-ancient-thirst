@@ -1,0 +1,20 @@
+{
+	"format_version": "1.20.80",
+	"render_controllers": {
+		"controller.render.huskwood_watcher": {
+			"geometry": "Geometry.default",
+			"materials": [
+				{
+					"*": "Material.default"
+				},
+				{
+					"*": "Material.emissive"
+				}
+			],
+			"textures": [
+				"Texture.default",
+				"Texture.emissive"
+			]
+		}
+	}
+}

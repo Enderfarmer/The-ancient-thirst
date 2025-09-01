@@ -1,0 +1,36 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.water_minion.melee_attack": {
+			"animation_length": 0.75,
+			"bones": {
+				"arm0": {
+					"rotation": {
+						"0.0": [
+							0,
+							0,
+							0
+						],
+						"0.5": [
+							120,
+							60,
+							120
+						],
+						"0.75": [
+							0,
+							0,
+							0
+						]
+					}
+				},
+				"body": {
+					"rotation": [
+						0,
+						0,
+						0
+					]
+				}
+			}
+		}
+	}
+}

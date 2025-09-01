@@ -1,0 +1,73 @@
+{
+	"format_version": "1.20.80",
+	"minecraft:entity": {
+		"description": {
+			"identifier": "ancient_thirst:block_consumer_mite",
+			"is_spawnable": true,
+			"is_summonable": true,
+			"is_experimental": false
+		},
+		"component_groups": {},
+		"components": {
+			"minecraft:nameable": {
+				"allow_name_tag_renaming": true
+			},
+			"minecraft:collision_box": {
+				"height": 0.4,
+				"width": 0.5
+			},
+			"minecraft:pushable": {
+				"is_pushable": true,
+				"is_pushable_by_piston": true
+			},
+			"minecraft:movement": {
+				"value": 0.25
+			},
+			"minecraft:movement.basic": {},
+			"minecraft:health": {
+				"value": 3,
+				"max": 3
+			},
+			"minecraft:physics": {
+				"has_gravity": true,
+				"has_collision": true,
+				"push_towards_closest_space": true
+			},
+			"minecraft:behavior.random_stroll": {
+				"priority": 2,
+				"speed_multiplier": 1.0,
+				"interval": 50
+			},
+			"minecraft:navigation.walk": {
+				"avoid_damage_blocks": true,
+				"can_jump": true,
+				"can_float": false,
+				"can_walk": true
+			},
+			"minecraft:jump.static": {},
+			"minecraft:loot": {
+				"table": "loot_tables/entities/block_consumer_mite.json"
+			},
+			"minecraft:experience_reward": {
+				"on_death": "query.last_hit_by_player ? math.random(3, 6): 0"
+			},
+			"minecraft:type_family": {
+				"family": [
+					"monster",
+					"withered",
+					"block_consumer_mite",
+					"ground_unit"
+				]
+			},
+			"minecraft:damage_sensor": {
+				"triggers": [
+					{
+						"cause": "wither",
+						"deals_damage": false
+					}
+				]
+			}
+		},
+		"events": {}
+	}
+}

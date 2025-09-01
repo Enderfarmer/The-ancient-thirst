@@ -1,0 +1,69 @@
+{
+	"resource_pack_name": "The ancient thirst",
+	"texture_name": "atlas.items",
+	"texture_data": {
+		"ancient_thirst_withered_dust": {
+			"textures": "textures/items/withered_ashes"
+		},
+		"ancient_thirst_mineral_water_bottle": {
+			"textures": "textures/items/mineral_water_item"
+		},
+		"ancient_thirst_water_drop": {
+			"textures": "textures/items/water_drop"
+		},
+		"ancient_thirst_charcoal_filter": {
+			"textures": "textures/items/charcoal_filter"
+		},
+		"ancient_thirst_filter_paper": {
+			"textures": "textures/items/filter_paper"
+		},
+		"ancient_thirst_gravel_filter": {
+			"textures": "textures/items/gravel_filter"
+		},
+		"ancient_thirst_mineral_filter": {
+			"textures": "textures/items/mineral_filter"
+		},
+		"ancient_thirst_sand_filter": {
+			"textures": "textures/items/sand_filter"
+		},
+		"ancient_thirst_water_filter_frame": {
+			"textures": "textures/items/water_filter_frame"
+		},
+		"ancient_thirst_withered_blade": {
+			"textures": "textures/items/mob_parts/mob_consumer_mite_blade"
+		},
+		"ancient_thirst_withered_tentacle_mouth": {
+			"textures": "textures/items/withered_tentacle_mouth"
+		},
+		"ancient_thirst_mite_eye": {
+			"textures": "textures/items/mite_eye"
+		},
+		"ancient_thirst_withered_guts": {
+			"textures": "textures/items/withered_guts"
+		},
+		"ancient_thirst_withered_fang": {
+			"textures": "textures/items/withered_fang"
+		},
+		"ancient_thirst_corrupted_skin_chunk": {
+			"textures": "textures/items/corrupted_skin_chunk"
+		},
+		"ancient_thirst_corruption_gem": {
+			"textures": "textures/items/corruption_gem"
+		},
+		"ancient_thirst_mob_cons_mite_spawn_egg": {
+			"textures": "textures/items/spawn_eggs/mob_consumer_mite_spawn_egg"
+		},
+		"ancient_thirst_block_cons_mite_spawn_egg": {
+			"textures": "textures/items/spawn_eggs/block_consumer_mite_spawn_egg"
+		},
+		"ancient_thirst_water_minion_spawn_egg": {
+			"textures": "textures/items/spawn_eggs/water_minion_spawn_egg"
+		},
+		"ancient_thirst_withered_animal_spawn_egg": {
+			"textures": "textures/items/spawn_eggs/withered_animal_spawn_egg"
+		},
+		"ancient_thirst_mirewhisperer_spawn_egg": {
+			"textures": "textures/items/spawn_eggs/mirewhisperer_spawn_egg"
+		}
+	}
+}

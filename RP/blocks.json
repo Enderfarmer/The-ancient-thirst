@@ -1,0 +1,43 @@
+{
+	"format_version": [
+		1,
+		1,
+		0
+	],
+	"ancient_thirst:withered_soil": {
+		"sound": "soul_soil"
+	},
+	"ancient_thirst:lifeless_block": {
+		"sound": "sand"
+	},
+	"ancient_thirst:corrupted_stonebrick": {
+		"sound": "stone"
+	},
+	"ancient_thirst:corrupted_stonebrick_slab": {
+		"sound": "stone"
+	},
+	"ancient_thirst:corrupted_soul_ground": {
+		"sound": "soul_sand"
+	},
+	"ancient_thirst:salt_ore": {
+		"sound": "stone"
+	},
+	"ancient_thirst:chiseled_glass": {
+		"sound": "glass"
+	},
+	"ancient_thirst:corrupted_huskwood": {
+		"sound": "stone"
+	},
+	"ancient_thirst:haunted_huskwood": {
+		"sound": "stone"
+	},
+	"ancient_thirst:soul_fungi": {
+		"sound": "shroomlight"
+	},
+	"ancient_thirst:corruption_gem_ore": {
+		"sound": "stone"
+	},
+	"ancient_thirst:water_purifier": {
+		"sound": "stone"
+	}
+}

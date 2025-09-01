@@ -1,0 +1,54 @@
+{
+    "format_version": "1.20.80",
+    "animation_controllers": {
+        "controller.animation.block_consumer_mite.move": {
+            "initial_state": "default",
+            "states": {
+                "default": {
+                    "transitions": [
+                        {
+                            "moving": "query.is_moving"
+                        }
+                    ]
+                },
+                "moving": {
+                    "animations": [
+                        "move"
+                    ],
+                    "transitions": [
+                        {
+                            "default": "!query.is_moving"
+                        }
+                    ],
+                    "blend_transition": 0.2
+                }
+            }
+        },
+        "controller.animation.block_consumer_mite.attack": {
+            "initial_state": "default",
+            "states": {
+                "default": {
+                    "animations": [
+                        "default"
+                    ],
+                    "transitions": [
+                        {
+                            "attack": "query.is_ram_attacking"
+                        }
+                    ]
+                },
+                "attack": {
+                    "animations": [
+                        "attack"
+                    ],
+                    "transitions": [
+                        {
+                            "default": "!query.is_ram_attacking"
+                        }
+                    ],
+                    "blend_transition": 0.2
+                }
+            }
+        }
+    }
+}

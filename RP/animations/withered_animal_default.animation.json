@@ -1,0 +1,25 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.withered_animal.default": {
+			"loop": true,
+			"animation_length": 2,
+			"bones": {
+				"mouthtentacle0": {
+					"rotation": {
+						"0.0": [20, 0, 0],
+						"1.0": [-20, 0, 0],
+						"2.0": [20, 0, 0]
+					}
+				},
+				"mouthtentacle1": {
+					"rotation": {
+						"0.0": [20, 0, 0],
+						"1.0": [-20, 0, 0],
+						"2.0": [20, 0, 0]
+					}
+				}
+			}
+		}
+	}
+}

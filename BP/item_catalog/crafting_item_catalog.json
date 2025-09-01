@@ -1,0 +1,44 @@
+{
+    "format_version": "1.21.70",
+    "minecraft:crafting_items_catalog": {
+        "categories": [
+            {
+                "category_name": "items",
+                "groups": [
+                    {
+                        "group_identifier": {
+                            "icon": "ancient_thirst:filter_paper",
+                            "name": "ancient_thirst:Filters"
+                        },
+                        "items": [
+                            "ancient_thirst:filter_paper",
+                            "ancient_thirst:charcoal_filter",
+                            "ancient_thirst:gravel_filter",
+                            "ancient_thirst:mineral_filter",
+                            "ancient_thirst:sand_filter"
+                        ]
+                    }
+                ]
+            },
+            {
+                "category_name": "nature",
+                "groups": [
+                    {
+                        "group_identifier": {
+                            "icon": "ancient_thirst:withered_tentacle_mouth",
+                            "name": "ancient_thirst:Corrupted mob parts"
+                        },
+                        "items": [
+                            "ancient_thirst:withered_tentacle_mouth",
+                            "ancient_thirst:mite_eye",
+                            "ancient_thirst:withered_blade",
+                            "ancient_thirst:withered_fang",
+                            "ancient_thirst:withered_guts",
+                            "ancient_thirst:corrupted_skin_chunk"
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

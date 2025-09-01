@@ -1,0 +1,98 @@
+{
+	"format_version": "1.20.80",
+	"minecraft:entity": {
+		"description": {
+			"identifier": "ancient_thirst:water_minion",
+			"is_spawnable": true,
+			"is_summonable": true,
+			"is_experimental": false
+		},
+		"component_groups": {},
+		"components": {
+			"minecraft:nameable": {
+				"allow_name_tag_renaming": true
+			},
+			"minecraft:physics": {
+				"has_collision": true,
+				"has_gravity": true,
+				"push_towards_closest_space": false
+			},
+			"minecraft:collision_box": {
+				"width": 1,
+				"height": 1.5
+			},
+			"minecraft:pushable": {
+				"is_pushable": true,
+				"is_pushable_by_piston": true
+			},
+			"minecraft:movement.basic": {},
+			"minecraft:movement": {
+				"value": 0.2
+			},
+			"minecraft:navigation.walk": {
+				"avoid_damage_blocks": true,
+				"avoid_portals": false,
+				"can_walk": true,
+				"can_jump": true
+			},
+			"minecraft:jump.static": {},
+			"minecraft:health": {
+				"value": 10
+			},
+			"minecraft:behavior.random_stroll": {
+				"priority": 5,
+				"speed_multiplier": 0.8
+			},
+			"minecraft:follow_range": {
+				"value": 20
+			},
+			"minecraft:water_movement": {
+				"drag_factor": 1.5
+			},
+			"minecraft:behavior.ranged_attack": {
+				"priority": 1,
+				"speed_multiplier": 1.25,
+				"attack_interval": 3,
+				"attack_radius": 10,
+				"swing": true
+			},
+			"minecraft:shooter": {
+				"def": "ancient_thirst:water_bullet",
+				"magic": false,
+				"power": 1
+			},
+			"minecraft:behavior.nearest_attackable_target": {
+				"priority": 2,
+				"within_radius": 16,
+				"entity_types": [
+					{
+						"filters": [
+							{
+								"test": "is_family",
+								"subject": "other",
+								"value": "withered"
+							}
+						],
+						"max_dist": 20
+					}
+				],
+				"attack_interval": 1,
+				"must_see": true
+			},
+			"minecraft:behavior.look_at_target": {
+				"priority": 3
+			},
+			"minecraft:behavior.look_at_player": {
+				"priority": 3
+			},
+			"minecraft:type_family": {
+				"family": [
+					"water",
+					"friendly",
+					"water_minion"
+				]
+			}
+		},
+		"events": {}
+	}
+}

@@ -1,0 +1,40 @@
+{
+	"format_version": "1.12",
+	"minecraft:recipe_shapeless": {
+		"description": {
+			"identifier": "ancient_thirst:water_purifier"
+		},
+		"ingredients": [
+			{
+				"count": 1,
+				"data": 0,
+				"item": "ancient_thirst:water_filter_frame"
+			},
+			{
+				"count": 1,
+				"data": 0,
+				"item": "ancient_thirst:charcoal_filter"
+			},
+			{
+				"count": 1,
+				"data": 0,
+				"item": "ancient_thirst:sand_filter"
+			},
+			{
+				"count": 1,
+				"data": 0,
+				"item": "ancient_thirst:gravel_filter"
+			},
+			{
+				"count": 1,
+				"data": 0,
+				"item": "ancient_thirst:mineral_filter"
+			}
+		],
+		"result": {
+			"count": 1,
+			"data": 0,
+			"item": "ancient_thirst:water_purifier"
+		}
+	}
+}
