@@ -64,6 +64,9 @@
 		},
 		"ancient_thirst_mirewhisperer_spawn_egg": {
 			"textures": "textures/items/spawn_eggs/mirewhisperer_spawn_egg"
+		},
+		"ancient_thirst_shadow_essence": {
+			"textures": "textures/items/shadow_essence"
 		}
 	}
 }

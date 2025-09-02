@@ -75,3 +75,6 @@ item.spawn_egg.entity.ancient_thirst:silent_scout.name=Spawn Silent scout
 entity.ancient_thirst:silent_scout.name=Silent scout
 tile.ancient_thirst:corruption_gem_ore.name=Corruption gem ore
 tile.ancient_thirst:water_purifier.name=Water purifier
+item.spawn_egg.entity.ancient_thirst:player_shadow.name=Spawn Your shadow
+entity.ancient_thirst:player_shadow.name=Your shadow
+item.ancient_thirst:shadow_essence=Essence of the shadows
